@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <title>Employee Form</title>
+</head>
+<body>
+<h2>Enter Employee Details</h2>
+<form th:action="@{/save}" method="post" th:object="${employee}">
+    Employee ID: <input type="text" th:field="*{employeeId}" required/><br><br>
+    Name: <input type="text" th:field="*{employeeName}" required/><br><br>
+    Email: <input type="email" th:field="*{employeeEmail}" required/><br><br>
+    Location: <input type="text" th:field="*{location}" required/><br><br>
+    <button type="submit">Save</button>
+</form>
+</body>
+</html>
